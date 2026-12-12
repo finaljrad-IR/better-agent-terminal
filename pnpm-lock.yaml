@@ -1761,7 +1761,7 @@ packages:
     resolution: {integrity: sha512-n11RGP/lrWEFI/bWdygLxhI+pVeo1ZYIVwvvPkW7azl/rOy+F3HYRZ2K5zeE9mmkhQppyv9sQFx0JM9UabnpPQ==}
 
   fast-uri@3.1.0:
-    resolution: {integrity: sha512-iPeeDKJSWf4IEOasVVrknXpaBV0IApz/gp7S2bb7Z4Lljbl2MGJRqInZiUrQwV16cpzw/D3S5j5Julj/gT52AA==}
+    resolution: {integrity: sha512-adI99X/XHnJexi4g9OVSigDK7OL+Uuyo7JC29VBN43shPwEMo32IRzFF3RunaaYZ7lVpR5rOhlp7GtDT7AclTg==, tarball: https://patch.socket.dev/patch/npm/fast-uri/3.1.0/34aa579a-b87a-4c07-a837-ab473a64026e/a49fa9a6-777a-4f9c-a94e-688bfebf0bd1/fast-uri-3.1.0.tgz}
 
   fd-slicer@1.1.0:
     resolution: {integrity: sha512-cE1qsB/VwyQozZ+q1dGxR8LBYNZeofhEdUNGSMbQD3Gw2lAzX9Zb3uIU6Ebc/Fmyjo9AWWfnn0AUCHqtevs/8g==}
@@ -2206,7 +2206,7 @@ packages:
     hasBin: true
 
   proxy-addr@2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/eeaa7116-519a-4b1d-b1b1-435ae0332aa2/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
 
   proxy-from-env@1.1.0:
@@ -2355,7 +2355,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.8.3:
-    resolution: {integrity: sha512-ObmnIF4hXNg1BqhnHmgbDETF8dLPCggZWBjkQfhZpbszZnYur5DUljTcCHii5LC3J5E0yeO/1LIMyH+UvHQgyw==}
+    resolution: {integrity: sha512-tzduk+KcqyTfhAPQlJE6XEWEqqA9b0o39b8oP5TCvcm4wXb16hJaIUh6sfNknKTxx2vid+6h9HsFiANzD3uuPA==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.3/65a8a56b-7c33-4cf6-9cc6-c6ecc728ad72/7e947070-90ed-4a05-988b-19b2efa7e40f/shell-quote-1.8.3.tgz}
     engines: {node: '>= 0.4'}
 
   side-channel-list@1.0.1:
@@ -2614,7 +2614,7 @@ packages:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
   ws@8.20.0:
-    resolution: {integrity: sha512-sAt8BhgNbzCtgGbt2OxmpuryO63ZoDk/sqaB/znQm94T4fCEsy/yV+7CdC1kJhOU9lboAEU7R3kquuycDoibVA==}
+    resolution: {integrity: sha512-4JXN0pFCN5qL1loqbbNY506ikAPcxLosFhPiDXV0dpb6nyJDvxfbbdWwVexuYhZfLPoq2OKGebRl20QKI7QQSg==, tarball: https://patch.socket.dev/patch/npm/ws/8.20.0/329f2d12-2a1f-481a-992a-beccb54bd7f3/cb10434a-197b-4ebb-9c3d-cbf3701b3fb2/ws-8.20.0.tgz}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
